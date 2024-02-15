@@ -27,6 +27,8 @@ FirestoreManager().resumeAll();
 await FirestoreManager().cancelAll();
 ```
 
+### FirestoreViewModel
+
 The above example uses a general scope (a singleton) but we recommend using `FirestoreViewModel` scopes.
 
 ```dart
