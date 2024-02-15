@@ -3,7 +3,6 @@ To use the `object` library with `cloud_firestore` in your Flutter/Dart project,
 ```yaml
 dependencies:
   firebase_cloud_firestore: ^4.15.4
-  object: ^1.0.0
 
 object:
   baseProjectFolder: 'lib'
