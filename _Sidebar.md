@@ -14,7 +14,7 @@
 
 [- Listen Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Listen-Collections)
 
-[- Pagination](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#pagination)
+[- Paginate Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Paginate-Collections)
 
 [- Collection Group](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#collection-group)
 
