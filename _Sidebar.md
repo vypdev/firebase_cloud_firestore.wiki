@@ -10,7 +10,7 @@
 
 ### [Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections)
 
-[- Get](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#get)
+[- Get](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Collections)
 
 [- Listen](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#listen)
 
