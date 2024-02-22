@@ -10,9 +10,9 @@
 
 ### [Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections)
 
-[- Get](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Collections)
+[- Get Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Collections)
 
-[- Listen](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#listen)
+[- Listen Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Listen-Collections)
 
 [- Pagination](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#pagination)
 
