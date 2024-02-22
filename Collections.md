@@ -98,7 +98,7 @@ To enhance query performance, consider including the maxActivePages parameter. T
 
 ```dart
 final chatsCollection = Collection(
-  reference: messagesCollectionReference(id),
+  reference: FirebaseFirestore.instance.collection('chats'),
   query: (query) => query
     .orderBy(
       'date',
