@@ -4,7 +4,7 @@
 
 ### [Documents](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Documents)
 
-[- Get Document](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Documentt)
+[- Get Document](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Document)
 
 [- Listen](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Documents#listen)
 
