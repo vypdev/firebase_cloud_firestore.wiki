@@ -16,8 +16,6 @@
 
 [- Paginate Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Paginate-Collections)
 
-[- Collection Group](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#collection-group)
-
 ### [Scopes](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Scopes)
 
 [- FirestoreViewModel](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Scopes#firestoreviewmodel)
