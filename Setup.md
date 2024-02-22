@@ -1,4 +1,6 @@
-To use the `object` library with `cloud_firestore` in your Flutter/Dart project, add it as a dependency in your `pubspec.yaml` file and configure it:
+#### Add Dependency
+
+Include `firebase_cloud_firestore` as a dependency in your `pubspec.yaml` file and configure it accordingly:
 
 ```yaml
 dependencies:
@@ -11,7 +13,9 @@ object:
   generationClassSuffix: 'Gen'
 ```
 
-Configure the classes you will get from Firestore with `object` before working with this library. This is an example:
+#### Configure Classes
+
+Before utilizing the object library, ensure to configure the classes that you'll retrieve from Firestore. Here's an example:
 
 ```dart
 import 'generated/model.g.dart';
@@ -44,13 +48,17 @@ class Chat extends ChatGen {
 }
 ```
 
-Then run:
+#### Generate Code 
+
+Run the following command to generate the necessary code:
 
 ```dart
 dart run object:build
 ```
 
-And configure the classes:
+#### Configure Application
+
+Integrate the generated code into your application:
 
 ```dart
 import 'package:flutter/material.dart';
