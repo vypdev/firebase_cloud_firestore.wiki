@@ -22,21 +22,21 @@ Chat chat = await chatDocument.get();
 
 ### [Documents](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Documents)
 
-[- Get](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Documents#get)
+[- Get Document](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Document)
 
-[- Listen](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Documents#listen)
+[- Listen Document](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Listen-Document)
 
 ### [Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections)
 
-[- Get](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#get)
+[- Get Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Get-Collections)
 
-[- Listen](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#listen)
+[- Listen Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Listen-Collections)
 
-[- Pagination](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#pagination)
-
-[- Collection Group](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Collections#collection-group)
+[- Paginate Collections](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Paginate-Collections)
 
 ### [Scopes](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Scopes)
 
 [- FirestoreViewModel](https://github.com/landamessenger/firebase_cloud_firestore/wiki/Scopes#firestoreviewmodel)
+
+
 
